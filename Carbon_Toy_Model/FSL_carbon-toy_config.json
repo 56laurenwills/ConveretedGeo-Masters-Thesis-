@@ -1,0 +1,26 @@
+{
+    "Generator": "Pythia",
+    "Generator Plugin": "",
+    "Geometry": "/path/to/lib64/libGMXPlugin.so",
+    "HepMC3 file": "",
+    "HepMC3 type of file": "",
+    "Magnetic Field Plugin": "",
+    "Magnetic Field Type": "Fixed Axial",
+    "Number of events": 100,
+    "Physics list name": "FTFP_BERT",
+    "Pythia event input file": "",
+    "Pythia type of event": "ttbar",
+    "Regions data": [],
+    "Sensitive Detector Extensions": [],
+    "User Action Extensions": [],
+    "g4ui_commands": [
+        "/tracking/verbose 0",
+        "/control/cout/prefixString G4Worker_",
+        "/run/numberOfThreads 1",
+        "/FSLdet/setField 4.0 tesla",
+        "/run/initialize"
+    ],
+    "p_x": 0.0,
+    "p_y": 0.0,
+    "p_z": 0.0
+}
